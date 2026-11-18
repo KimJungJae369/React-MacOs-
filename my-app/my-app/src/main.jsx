@@ -81,8 +81,11 @@ import './index.css'
 // 컴포넌트 스타일_02 : CSS-in-JS로 스타일링
 
 // import TailwindCss from './reactMac/TailwindCss/1. TailwindCssStyle/1. TailwindCssStyle'
-import TailwindMerge from './reactMac/TailwindCss/2. TailwindMerge/TailwindMerge'
+// import TailwindMerge from './reactMac/TailwindCss/2. TailwindMerge/TailwindMerge'
 // TailwindCss 스타일링
+
+import ImageRendering from './reactMac/Images/ImageRendering'
+// 이미지 렌더링
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -151,7 +154,10 @@ createRoot(document.getElementById('root')).render(
     {/* 컴포넌트 스타일_02 : CSS-in-JS로 스타일링 */}
 
     {/* <TailwindCss /> */}
-    <TailwindMerge />
+    {/* <TailwindMerge /> */}
     {/* TailwindCssStyle 스타일링*/}
+
+    <ImageRendering />
+    {/* 이미지 렌더링 */}
   </StrictMode>
 )
