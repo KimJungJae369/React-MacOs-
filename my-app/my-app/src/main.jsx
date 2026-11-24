@@ -84,7 +84,8 @@ import './index.css'
 // import TailwindMerge from './reactMac/TailwindCss/2. TailwindMerge/TailwindMerge'
 // TailwindCss 스타일링
 
-import ImageRendering from './reactMac/Images/ImageRendering'
+// import ImageRendering from './reactMac/Images/ImageRendering'
+import SrcImages from './reactMac/Images/SrcImages'
 // 이미지 렌더링
 
 createRoot(document.getElementById('root')).render(
@@ -157,7 +158,8 @@ createRoot(document.getElementById('root')).render(
     {/* <TailwindMerge /> */}
     {/* TailwindCssStyle 스타일링*/}
 
-    <ImageRendering />
+    {/* <ImageRendering /> */}
+    <SrcImages />
     {/* 이미지 렌더링 */}
   </StrictMode>
 )
