@@ -17,22 +17,20 @@
 
 
 
-
 import React from 'react'
 
 export default function LilineStyle() {
-    const style = {
+    const styleType = {
         backgroundColor : 'red',
         color : 'blue',
         fontSize : 16,
         padding : 10,
     }
   return (
-    <div style={style}>
-        <div style={{textAlign : "center"}}>Hellow</div>
-    </div>
+    <div style={styleType}>LilineStyle</div>
   )
 }
+
 
 
 

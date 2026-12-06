@@ -14,15 +14,15 @@
 
 import React from 'react'
 
-export default function counterReducer(state : number, action : {type : string}) {
+export default function counterReducer(state : number, action : {type : String}) {
     switch(action.type){
         case "INCREMENT" : 
             return state + 1;
         case "DECREMENT" : 
             return state - 1;
-        case "RESET" : 
-            return 0;
+        case 'RESET' : 
+            return 0
         default : 
-            throw new Error(`Ungandled action type : ${action.type}`);
+            throw new Error(`Unhandled action type: ${action.type}`);
     }
 }

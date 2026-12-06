@@ -1,7 +1,22 @@
-import React from 'react'
+// import React from 'react'
+
+// const Button = styled.button`
+//     background: transparent;
+//     border-radius: 3px;
+//     border: 2px solid #bf4f74;
+//     color: #bf4f74;
+//     margin: 0.1em;
+//     padding: 0.25em 1em;
+// `
+
+// export default function StyledComponent() {
+//   return <Button>Click Me</Button>
+// }
+
+
 import styled from 'styled-components'
 
-const Button = styled.button`
+const ButtonStyle = styled.button`
     background: transparent;
     border-radius: 3px;
     border: 2px solid #bf4f74;
@@ -11,8 +26,12 @@ const Button = styled.button`
 `
 
 export default function StyledComponent() {
-  return <Button>Click Me</Button>
+  return (
+    <ButtonStyle>click</ButtonStyle>
+  )
 }
+
+
 
 /*
     Styled-Component

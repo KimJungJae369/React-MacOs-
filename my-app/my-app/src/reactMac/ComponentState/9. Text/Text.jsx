@@ -1,17 +1,20 @@
 import Productitem from './Productitem';
-
 export default function Product() {
-  const handleBuy = () => {
-    console.log('구매 완료: MacBook Pro 14');
-  };
+  const handleBuy  = () => {
+    console.log('구매 완료');
+  }
 
+  const handleCardClick = () => {
+    console.log('상품 카드 클릭');
+  }
   return (
     <div>
       <Productitem
         title="MacBook Pro 14"
         brand="Apple"
         price={2790000}
-        onBuy={handleBuy}
+        onBuy = {handleBuy}
+        onCardClick = {handleCardClick}
       >
         <p>M4 Pro</p>
         <p>24GB RAM</p>

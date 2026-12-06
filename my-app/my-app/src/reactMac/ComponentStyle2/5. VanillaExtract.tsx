@@ -5,7 +5,7 @@ import {vanillaExtractPlugin} from '@vanilla-extract/vite-plugin'
 export default function VanillaExtract() {
     piugins : [react(), vanillaExtractPlugin()]
   return (
-    <div>dd</div>
+    <div>vanilla-extract</div>
   )
 }
 

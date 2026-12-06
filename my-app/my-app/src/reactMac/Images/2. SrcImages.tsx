@@ -8,24 +8,49 @@
 //   )
 // }
 
+// import image from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
+// export default function SrcImages() {
+//   return (
+//     <>
+//         <img src={image} alt="image" />
+//     </>
+//   )
+// }
+
 
 
 // 2. CSS 속성으로 렌더링하기
+// import image from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
+// import './index.css'
+// export default function SrcImages() {
+//   return (
+//     <div
+//         // style={{
+//         //     width : 640,
+//         //     height : 320,
+//         //     background : `url(${image})`
+//         // }}
+//         className='bg'
+//     ></div>
+//   )
+// }
+
 import image from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
 import './index.css'
-export default function SrcImages() {
-  return (
-    <div
-        // style={{
-        //     width : 640,
-        //     height : 320,
-        //     background : `url(${image})`
-        // }}
-        className='bg'
-    ></div>
-  )
+export default function SrcImages(){
+    return(
+        <div
+            style={{
+                
+                width : 640,
+                height : 320,
+                background : `url(${image})`
+            }}
+            className='bg'
+        ></div>
+    )
+    
 }
-
 
 /*
     src 폴더에서 이미지 렌더링하기

@@ -2,14 +2,15 @@ import User from './User'
 import React from 'react'
 
 export default function Children() {
+    const UserObj = {
+        title : 'MacBook Pro 14',
+        brand : 'Apple',
+        price : 2790000
+    }
     return (
         <>
-            <User
-                title="MacBook Pro 14"
-                price={2790000}
-                brand="Apple"
-                >
-                <p>M4 Pro</p>
+            <User {...UserObj}>
+                <p>M4 Pro 칩</p>
                 <p>24GB RAM</p>
                 <p>512GB SSD</p>
             </User>

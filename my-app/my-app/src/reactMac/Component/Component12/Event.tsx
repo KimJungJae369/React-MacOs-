@@ -1,21 +1,22 @@
 import Modal from './Modal'
 
 export default function Event() {
-    const handleBuy = () => {
-        console.log('구매 완료');
+    const UserObj = {
+        title : 'MacBook Pro14',
+        brand : 'Apple',
+        price : 2790000,
+    }
+
+    const onBuy = () => {
+        console.log('구매 완료 함수');
     }
   return (
     <div>
-        <Modal
-            title="MacBook Pro 14"
-            price={2790000}
-            brand="Apple"
-            onBuy={handleBuy}
-        >
-        <p>M4 Pro</p>
-        <p>24GB RAM</p>
-        <p>512GB SSD</p>
-    </Modal>
+        <Modal {...UserObj} onBuy={onBuy}>
+            <p>M4 Pro칩</p>
+            <p>24GB RAM</p>
+            <p>512GB SSD</p>
+        </Modal>
     </div>
   )
 }
@@ -100,8 +101,9 @@ export default function Event() {
     as HTMLElement
     = 깐깐한 타입스크립트에게 '이건 무조건 HTML 태그니까 토 달지 말고 통과시켜'라고 개발자가 직접 보증을 서는 치트키
     = 이건 "강제로 믿게 만드는 것"이지, 실제로 타입을 바꾸는건 아니다
+    = TypeScript에게 해당 요소가 HTML 요소라고 알려주는 타입 단언
     
     as = "컴퓨터의 추측보다 개발자의 확신을 우선시하겠다"는 선언문
     
-    currentTarget = 지금 이벤트를 처리하고 있는 요소 / 어떤 요소에 이벤트를 처리하고 있는 중
+    currentTarget = 지금 이벤트를 처리하고 있는 요소 / 어떤 요소에 이벤트를 처리하고 있는 중 / 이벤트가 등록된 요소를 가르킨다
 */

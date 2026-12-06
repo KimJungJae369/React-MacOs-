@@ -15,3 +15,4 @@ export default function CountDisplay({count} : {count : number}) {
     </div>
   )
 }
+

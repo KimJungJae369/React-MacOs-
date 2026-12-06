@@ -55,6 +55,7 @@ function Header(){
   return(
     <header>
       <h1>Header</h1>
+      <Nav />
     </header>
   )
 }
@@ -70,7 +71,6 @@ function Nav(){
 function Article(){
   return(
     <article>
-      <Nav />
       <h3>Article</h3>
     </article>
   )

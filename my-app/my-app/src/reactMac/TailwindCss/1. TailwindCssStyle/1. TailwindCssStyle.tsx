@@ -41,7 +41,7 @@ export default function TailwindCssStyle() {
     = 또한 TailwindCss는 '커스터마이징'이 가능하여 프로젝트의 요구사항에 맞게 색상, 폰트, 간격 등의 디자인 시스템을 정의할 수 있다
 
     1. 설치
-    = Vite 환경에서는 '@tailwindcss/vite' 플러그인이 자동으로 처리하기 때문에 따로 설치하지 않아도 된다 
+    = Vite 환경에서는 '@tailwindcss/vite' 플러그인이 자동으로 처리하기 때문에 따로 설치하지 않아도 된다
         - npm i -D tailwindcss -> @tailwindcss/vite
 
     2. 기본 사용법

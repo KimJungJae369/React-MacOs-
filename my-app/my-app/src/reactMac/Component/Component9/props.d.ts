@@ -7,7 +7,7 @@
 // }
 
 interface UserType{
-  Obj  : {
+  Obj : {
     name : string,
     age : number,
     body : string,

@@ -1,163 +1,62 @@
-
-// import React, { useState } from 'react';
-
-// type ProductitemType = {
-//   title: string;
-//   brand: string;
-//   price: number;
-//   onBuy: () => void;
-//   children: React.ReactNode;
-// };
-
-// export default function Productitem({
-//   title,
-//   brand,
-//   price,
-//   onBuy,
-//   children,
-// }: ProductitemType) {
-//   // 좋아요 상태
-//   const [likeCount, setLikeCount] = useState(0);
-
-//   // 장바구니 상태
-//   const [cartCount, setCartCount] = useState(0);
-
-//   // 상품 카드 클릭
-//   const handleCardClick = (
-//     e: React.MouseEvent<HTMLDivElement>
-//   ) => {
-//     const target = e.currentTarget as HTMLElement;
-
-//     console.log('상품 카드 버블링');
-//     console.log('클릭한 요소:', target.innerText);
-//   };
-
-//   // 상품 카드 캡처링
-//   const handleCardCapture = () => {
-//     console.log('상품 카드 캡처링');
-//   };
-
-//   // 좋아요 버튼
-//   const handleLikeClick = (
-//     e: React.MouseEvent<HTMLButtonElement>
-//   ) => {
-//     e.stopPropagation();
-
-//     const target = e.currentTarget as HTMLElement;
-//     console.log('클릭한 버튼:', target.innerText);
-
-//     setLikeCount((prev) => prev + 1);
-//   };
-
-//   // 장바구니 버튼
-//   const handleCartClick = (
-//     e: React.MouseEvent<HTMLButtonElement>
-//   ) => {
-//     e.stopPropagation();
-
-//     const target = e.currentTarget as HTMLElement;
-//     console.log('클릭한 버튼:', target.innerText);
-
-//     setCartCount((prev) => prev + 1);
-//   };
-
-//   // 구매 버튼
-//   const handleBuyClick = (
-//     e: React.MouseEvent<HTMLButtonElement>
-//   ) => {
-//     e.stopPropagation();
-
-//     const target = e.currentTarget as HTMLElement;
-//     console.log('클릭한 버튼:', target.innerText);
-
-//     onBuy();
-//   };
-
-//   return (
-//     <div
-//       onClick={handleCardClick}
-//       onClickCapture={handleCardCapture}
-//     >
-//       <h1>{title}</h1>
-
-//       <p>브랜드: {brand}</p>
-
-//       <h2>가격: {price.toLocaleString()}원</h2>
-
-//       <p>
-//         추가 정보: {React.Children.count(children)}개
-//       </p>
-
-//       <div>{children}</div>
-
-//       <button type="button" onClick={handleLikeClick}>
-//         좋아요: {likeCount}
-//       </button>
-
-//       <button type="button" onClick={handleCartClick}>
-//         장바구니: {cartCount}개
-//       </button>
-
-//       <button type="button" onClick={handleBuyClick}>
-//         구매하기
-//       </button>
-//     </div>
-//   );
-// }
-
-
-
-import React, { useState } from 'react'
+import React from 'react'
+import { useState } from 'react'
 
 type ProductitemType = {
   title : string,
   brand : string,
   price : number,
   onBuy : () => void,
+  onCardClick : () => void,
   children : React.ReactNode
 }
 
-export default function Productitem({title,brand,price,onBuy,children} : ProductitemType) {
-  const [likeCount, setLikeCount] = useState(0);
-  const [cartCount, setCartCount] = useState(0);
-
-  const handleCardClick = (e : React.MouseEvent<HTMLDivElement>) => {
-    const target = e.currentTarget as HTMLElement
-    console.log('상품 카드 버블링');
-    console.log('클릭한 요소:', target.innerText);
+export default function Productitem({title, brand, price, onBuy, onCardClick, children} : ProductitemType) {
+  const [count, setCount] = useState(0);
+  const handlerLike = () => {
+    setCount(prev => prev + 1);
   }
 
-  const handleCardCapture = () => {
-    console.log('상품 카드 캡처링');
+  const [cart, setCart] = useState(0);
+  const handlerCart = () => {
+    setCart(prev => prev + 1);
   }
 
-  const handleCartClick = (e : React.MouseEvent<HTMLElement>) => {
+  const CapTrue = () => {
+    console.log('캡처링');
+  }
+
+  const hanldeBuy = (e : React.MouseEvent<HTMLButtonElement>) => {
     e.stopPropagation();
-    const target = e.currentTarget as HTMLElement
-    console.log(target.innerText);
-    setCartCount(prev => prev + 1);
-  }
-
-  const handleBuyClick = (e : React.MouseEvent<HTMLButtonElement>) => {
-    e.stopPropagation();
-    const target = e.currentTarget as HTMLElement
-    console.log(target.innerText);
-    setLikeCount(prev => prev + 1);
     onBuy();
+  }
+
+  const linkClick = (e : React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+  }
+
+  const cardClick = (e : React.MouseEvent<HTMLDivElement>) => {
+    const target = e.currentTarget as HTMLElement;
+    // console.log(target.innerText);
+    onCardClick();
   }
   return (
     <div
-      onClick={handleCardClick}
-    onClickCapture={handleCardCapture}
+      onClickCapture={CapTrue}
+      onClick={cardClick}
     >
-        <h1>{title}</h1>
-        <p>브랜드: {brand}</p>
-        <h2>가격: {price.toLocaleString()}원</h2>
-        <p>추가 정보: {React.Children.count(children)}개</p>
-        <div>{children}</div>
-        <button onClick={handleBuyClick}>좋아요: {likeCount}</button>
-        <button onClick={handleCartClick}>장바구니:{cartCount}</button>
-        <button onClick={handleBuyClick}>구매하기</button>
+      <h3>{title}</h3>
+      {brand}
+      <h1>{price.toLocaleString()}원</h1>
+      <p>추가 상품 정보</p>
+      {children}
+      <p>추가 상품 수 : {React.Children.count(children)}</p>
+      <a href="https://www.naver.com" onClick={linkClick}>상세 페이지 이동</a>
+      <p>좋아요 : {count}개</p>
+      <p>장바구니 : {cart}개</p>
+      <button onClick={handlerLike}>좋아요</button>
+      <button onClick={handlerCart}>장바구니</button>
+      <br />
+      <button onClick={hanldeBuy}>구매하기</button>
     </div>
   )
 }

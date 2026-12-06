@@ -24,7 +24,15 @@ export default function App() {
 
         2) Vite 설정(vite.config.js)에 아래 플러그인 추가
             import { vanillaExtractPlugin } from '@vanilla-extract/vite-plugin'
-            plugins: [react(), vanillaExtractPlugin()]
-            
+            plugins: [react(), vanillaExtractPlugin()] 
+
         3) 이 파일에서 './App.css.ts'를 import하여 vanilla-extract 스타일 사용
+
+    ※ 이전 화면 렌더링 문제 메모:
+        = 원인은 패키지가 하나 설치되지 않아서가 아니었다
+        = 패키지는 이미 설치되어 있었고, vite.config.js에 vanillaExtractPlugin이 등록되지 않은 설정 누락이었다
+        = vite.config.js에 다음을 추가하면 해결된다
+            import { vanillaExtractPlugin } from '@vanilla-extract/vite-plugin'
+            plugins: [react(), tailwindcss(), vanillaExtractPlugin()]
+        = App.tsx와 App.css.ts의 나머지 코드는 이상이 없었다
 */

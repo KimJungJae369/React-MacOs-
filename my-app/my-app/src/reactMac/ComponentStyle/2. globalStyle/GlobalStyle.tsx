@@ -12,11 +12,12 @@ import Children from './Children'
 export default function GlobalStyle() {
   return (
     <div>
-      <button className='btn'>GlobalStyle Button</button>
+      <button className='btn'>click</button>
       <Children />
     </div>
   )
 }
+
 
 
 /*

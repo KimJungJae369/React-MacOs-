@@ -23,24 +23,21 @@ import { useReducer, useState } from "react"
 //   )
 // }
 
+
+import React from 'react'
+
 export default function UseReduceHook(state : number, action : {type : string}) {
     switch(action.type){
-        case "INCREMENT" : {
+        case "INCREMENT" : 
             return state + 1;
-        }
-        case "DECREMENT" : {
-            return state - 1
-        }
-        case "RESET" : {
+        case "DECREMENT" : 
+            return state - 1;
+        case "REST" : 
             return 0
-        }
-        default : {
+        default : 
             return state;
-        }
     }
 }
-
-
 
 
 

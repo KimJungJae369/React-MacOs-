@@ -1,14 +1,26 @@
-import { container, button, active } from './App.css.ts'
+import { container,button,action } from './App.css.ts'
+
+// export default function App() {
+//   const isActive = true;
+//   return (
+//     <div className={container}>
+//       <h1>Vanilla Extract</h1>
+//       <button className={`${button} ${isActive && active}`}>Click me</button>
+//     </div>
+//   )
+// }
 
 export default function App() {
-  const isActive = true;
+  const isAction = false;
   return (
     <div className={container}>
+      container
       <h1>Vanilla Extract</h1>
-      <button className={`${button} ${isActive && active}`}>Click me</button>
+      <button className={`${button} #{isAction && action}`}>click</button>
     </div>
   )
 }
+
 
 /*
     3. 동적 스타일

@@ -26,12 +26,14 @@
 //         console.log('부모');
 //     }
 
+
 //     const handlerBubble = () => {
 //         console.log('자식');
 //     }
 //   return (
 //     <div onClickCapture={handlerCaptrue}>
-//         <button onClick={handlerBubble}>click</button>
+//         부모
+//         <button onClick={handlerBubble}>자식</button>
 //     </div>
 //   )
 // }
@@ -117,12 +119,14 @@
 //         console.log('부모');
 //     }
 
+
 //     const handlerBubble = () => {
 //         console.log('자식');
 //     }
 //   return (
 //     <div onClick={handlerCaptrue}>
-//         <button onClick={handlerBubble}>click</button>
+//         부모
+//         <button onClick={handlerBubble}>자식</button>
 //     </div>
 //   )
 // }
@@ -207,13 +211,15 @@
 //         console.log('부모');
 //     }
 
+
 //     const handlerBubble = (e : React.MouseEvent<HTMLButtonElement>) => {
 //         e.stopPropagation();
 //         console.log('자식');
 //     }
 //   return (
 //     <div onClick={handlerCaptrue}>
-//         <button onClick={handlerBubble}>click</button>
+//         부모
+//         <button onClick={handlerBubble}>자식</button>
 //     </div>
 //   )
 // }

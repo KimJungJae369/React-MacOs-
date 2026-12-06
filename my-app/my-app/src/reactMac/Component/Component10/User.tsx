@@ -21,16 +21,16 @@ type UserType = {
   name : string,
   age : number,
   body : string,
-  Handler : () => void;
+  Handler : () => void
 }
 
 export default function User({name, age, body, Handler} : UserType) {
   return (
     <div>
-        <p>Name : {name}</p>
-        <p>Age : {age}</p>
-        <p>Body : {body}</p>
-        <button onClick={Handler}>click</button>
+      <p>name : {name}</p>
+      <p>age : {age}</p>
+      <p>body : {body}</p>
+      <button onClick={Handler}>click</button>
     </div>
   )
 }

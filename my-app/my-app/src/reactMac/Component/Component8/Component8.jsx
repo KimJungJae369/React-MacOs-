@@ -21,17 +21,17 @@ import User from './User'
 
 export default function Component8() {
     const UserObj = {
-        name : 'Kim',
+        name : 'KimJungjae',
         age : 31,
         body : '176cm'
     }
 
-    const clickHandler = () => {
+    const handlerClick = () => {
         console.log('click');
     }
     return (
         <>
-            <User Obj={UserObj} Handler={clickHandler}/>
+            <User Obj={UserObj} Handler={handlerClick}/>
         </>
     )
 }

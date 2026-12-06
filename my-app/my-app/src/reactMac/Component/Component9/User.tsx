@@ -24,11 +24,11 @@ export default function User(props : UserType) {
   } = props
   return (
     <div>
-      <p>Name : {name}</p>
-      <p>Age : {age}</p>
-      <p>Body : {body}</p>
-      <button onClick={Handler}>click</button>
-    </div>
+        <p>name : {name}</p>
+        <p>age : {age}</p>
+        <p>body : {body}</p>
+        <button onClick={Handler}>click</button>
+    </div>  
   )
 }
 

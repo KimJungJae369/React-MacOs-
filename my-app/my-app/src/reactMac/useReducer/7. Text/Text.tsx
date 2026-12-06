@@ -1,4 +1,4 @@
-import {useReducer} from 'react'
+import {useReducer, useState} from 'react'
 
 // type Action = {
 //   type : string
@@ -50,31 +50,28 @@ type Action = {
 
 function reducer(state : number, action : Action){
   switch(action.type){
-    case "INCREMENT" : 
+    case 'INCREMENT' : 
       return state + 1;
 
-    case "DECREMENT" : 
+    case 'DECREMENT' : 
       return state - 1;
 
-    case "RESET" : 
-      return 0;
-
     default : 
-      return state;
+      return 0;
   }
 }
 
 export default function Text() {
-  const [count, countDispacht] = useReducer(reducer, 0);
+  const [count, dispatch] = useReducer(reducer, 0);
   return (
     <div>
       <h1>Count : {count}</h1>
-      <button onClick={() => countDispacht({type : 'INCREMENT'})}>INCREMENT</button>
-      <button onClick={() => countDispacht({type : 'DECREMENT'})}>DECREMENT</button>
-      <button onClick={() => countDispacht({type : 'RESET'})}>RESET</button>
+      <button onClick={() => dispatch({type : 'INCREMENT'})}>INCREMENT</button>
+      <button onClick={() => dispatch({type : 'DECREMENT'})}>DECREMENT</button>
     </div>
   )
 }
+
 
 
 

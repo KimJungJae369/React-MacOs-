@@ -6,17 +6,14 @@
 //     }
 // }
 
+import React from 'react'
 
-
-import React, { Component } from 'react'
-
-export default class Component2 extends Component {
-  render() {
-    return (
-      <div>Component2</div>
-    )
-  }
+export default function Component2() {
+  return (
+    <div>Component2</div>
+  )
 }
+
 
 
 

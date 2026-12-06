@@ -84,8 +84,8 @@ import './index.css'
 // import TailwindMerge from './reactMac/TailwindCss/2. TailwindMerge/TailwindMerge'
 // TailwindCss 스타일링
 
-// import ImageRendering from './reactMac/Images/ImageRendering'
-import SrcImages from './reactMac/Images/SrcImages'
+// import ImageRendering from './reactMac/Images/1. ImageRendering'
+import SrcImages from './reactMac/Images/2. SrcImages'
 // 이미지 렌더링
 
 createRoot(document.getElementById('root')).render(

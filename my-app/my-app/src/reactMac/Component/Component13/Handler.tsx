@@ -61,13 +61,14 @@
 // import React from 'react'
 
 // export default function Handler() {
-//     const handlerClick = () => {
-//         console.log('함수참조');
+//     const hanlderClick = () => {
+//         console.log('함수 참조');
 //     }
 //   return (
-//     <button onClick={handlerClick}>Handler</button>
+//     <button onClick={hanlderClick}>Handler</button>
 //   )
 // }
+
 
 
 
@@ -129,14 +130,13 @@
 import React from 'react'
 
 export default function Handler() {
-    const handlerClick = (title : string) => {
+    const hanlderClick = (title : string) => {
         console.log(title);
     }
   return (
-    <button onClick={() => handlerClick('이벤트 핸들러 매개변수')}>Handler</button>
+    <button onClick={() => hanlderClick('이벤트 핸들러')}>Handler</button>
   )
 }
-
 
 
 

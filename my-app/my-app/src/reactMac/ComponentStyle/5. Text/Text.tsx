@@ -1,30 +1,24 @@
-import styles from "./ProductCard.module.css";
-import classNames from "classnames";
-import "./ProductCard.css";
+import ProductCard from './ProductCard'
 
-export default function ProductCard() {
+export default function Text() {
   return (
-    <div className="product-card">
-      <h1
-        style={{
-          fontSize: "24px",
-          textAlign: "center",
-        }}
-      >
-        맥북 프로
-      </h1>
+    <div>
+        <ProductCard
+          title='MacBook 14'
+          isSoldOut = {false}
+        />
 
-      <div>
-        <p>M4 Pro</p>
-        <p>24GB RAM</p>
-        <p>512GB SSD</p>
-      </div>
-
-      <p className={styles.price}>2,790,000원</p>
-
-      <button className={classNames("button", "primary")}>
-        장바구니
-      </button>
+        <ProductCard 
+          title='Apple Pro'
+          isSoldOut = {false}
+        />
     </div>
-  );
+  )
 }
+
+/*
+  classNames란?
+  - 조건에 따라 CSS 클래스를 쉽게 적용하도록 도와주는 라이브러리
+  - 조건에 따라 CSS 클래스를 선택해 주는 도구
+  - 스타일에 on/off 같은 스위치의 같은 것
+*/

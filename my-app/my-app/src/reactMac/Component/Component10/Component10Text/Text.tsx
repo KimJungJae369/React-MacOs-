@@ -52,29 +52,28 @@
 //   )
 // }
 
-
 type HeaderType = {
-  title : string
+  title : string,
 }
 
 function Header({title} : HeaderType){
   return(
-    <h1>{title}</h1>
+    <p>{title}</p>
   )
 }
 
-type SubType = {
+type SumType = {
   id : number,
   name : string,
   age : number
 }
 
 type SectionType = {
-  lists : SubType[];
+  lists : SumType[];
 }
 
-function Section({ lists }: SectionType) {
-  return (
+function Section({lists} : SectionType){
+  return(
     <ul>
       {lists.map((item) => (
         <li key={item.id}>
@@ -82,7 +81,7 @@ function Section({ lists }: SectionType) {
         </li>
       ))}
     </ul>
-  );
+  )
 }
 
 type FooterType = {
@@ -91,7 +90,9 @@ type FooterType = {
 
 function Footer({footers} : FooterType){
   return(
-    <h2>{footers}</h2>
+    <p>
+      {footers}
+    </p>
   )
 }
 

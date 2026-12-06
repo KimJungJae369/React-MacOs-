@@ -19,7 +19,6 @@
 // }
 
 // import { css } from '@emotion/css'
-// import React from 'react'
 
 // export default function Emotion() {
 //   return (
@@ -33,12 +32,12 @@
 //                 margin : 0.1em;
 //                 padding : 0.25em 1em;
 //             `}
-//         >Click Me</button>
+//         >
+//             click
+//         </button>
 //     </div>
 //   )
 // }
-
-
 
 
 
@@ -65,23 +64,27 @@
 // }
 
 import { css } from '@emotion/css'
-import React from 'react'
 
 export default function Emotion() {
     const isAction = true;
   return (
     <div>
-        <button className={css`
-            background : ${isAction ? 'red' : 'transparent'};
-            border-radius : 10px;
-            border : 2px solid #fff;
-            color : ${isAction ? 'white' : 'gray'};
-            margin : 0.1em;
-            padding : 0.25em 1em;
-        `}>button</button>
+        <button
+            className={css`
+                background : ${isAction ? 'blue' : 'red'};
+                border-radius : 3px;
+                border : 2px solid #fff;
+                color : ${isAction ? 'red' : 'blue'};
+                margin : 0.1em;
+                padding : 0.25em 1em;
+            `}
+        >
+            Click
+        </button>
     </div>
   )
 }
+
 
 
 
