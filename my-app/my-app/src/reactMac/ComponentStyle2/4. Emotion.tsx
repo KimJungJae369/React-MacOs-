@@ -19,6 +19,7 @@
 // }
 
 // import { css } from '@emotion/css'
+// import React from 'react'
 
 // export default function Emotion() {
 //   return (
@@ -30,11 +31,9 @@
 //                 border : 2px solid #fff;
 //                 color : #fff;
 //                 margin : 0.1em;
-//                 padding : 0.25em 1em;
+//                 padding : 0.25em 1em;  
 //             `}
-//         >
-//             click
-//         </button>
+//         >Click Up</button>
 //     </div>
 //   )
 // }
@@ -42,7 +41,7 @@
 
 
 
-// 2. 동적 emotion 스타일
+// 2. 동적(삼항 연산자) emotion 스타일
 // import { css } from '@emotion/css'
 
 // export default function Emotion() {
@@ -71,19 +70,20 @@ export default function Emotion() {
     <div>
         <button
             className={css`
-                background : ${isAction ? 'blue' : 'red'};
+                background : ${isAction ? 'red' : 'yellow'};
                 border-radius : 3px;
                 border : 2px solid #fff;
-                color : ${isAction ? 'red' : 'blue'};
+                color : ${isAction ? 'black' : 'white'};
                 margin : 0.1em;
                 padding : 0.25em 1em;
             `}
         >
-            Click
+            clilck Up
         </button>
     </div>
   )
 }
+
 
 
 

@@ -14,9 +14,9 @@ import React from 'react'
 export default function User(props) {
   return (
     <div>
-      <p>name : {props.name}</p>
-      <p>age : {props.age}</p>
-      <p>body : {props.body}</p>
+        <p>name : {props.name}</p>
+        <p>age : {props.age}</p>
+        <p>body : {props.body}</p>
     </div>
   )
 }

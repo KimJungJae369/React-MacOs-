@@ -16,9 +16,9 @@ export default function Product() {
         onBuy = {handleBuy}
         onCardClick = {handleCardClick}
       >
-        <p>M4 Pro</p>
-        <p>24GB RAM</p>
-        <p>512GB SSD</p>
+        <li>M4 Pro</li>
+        <li>24GB RAM</li>
+        <li>512GB SSD</li>
       </Productitem>
     </div>
   );

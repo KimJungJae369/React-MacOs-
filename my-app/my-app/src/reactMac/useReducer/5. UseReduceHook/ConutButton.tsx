@@ -10,13 +10,17 @@ import {useState} from 'react'
 //   )
 // }
 
-export default function ConutButton({incerment, decrement, reset} : {incerment : () => void, decrement : () => void, reset : () => void}) {
+type CountButtonType = {
+  incerment : () => void,
+  decrement : () => void,
+  reset : () => void,
+}
+export default function ConutButton({incerment, decrement, reset} : CountButtonType) {
   return (
     <div>
-        <button onClick={incerment}>incerment</button>
-        <button onClick={decrement}>Decrement</button>
-        <button onClick={reset}>Reset</button>
+      <button onClick={incerment}>Increment</button>
+      <button onClick={decrement}>Decrement</button>
+      <button onClick={reset}>Reset</button>
     </div>
   )
 }
-

@@ -1,4 +1,4 @@
-import { container,button,action } from './App.css.ts'
+// import { container,button,action } from './App.css.ts'
 
 // export default function App() {
 //   const isActive = true;
@@ -10,16 +10,18 @@ import { container,button,action } from './App.css.ts'
 //   )
 // }
 
+import {container, button, action} from './App.css.ts'
+
 export default function App() {
-  const isAction = false;
+  const isAction = true;
   return (
     <div className={container}>
-      container
-      <h1>Vanilla Extract</h1>
-      <button className={`${button} #{isAction && action}`}>click</button>
+      <h1 className={button}>Hover</h1>
+      <button className={`${button} ${isAction && action}`}>click</button>
     </div>
   )
 }
+
 
 
 /*

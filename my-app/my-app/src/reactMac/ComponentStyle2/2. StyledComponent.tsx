@@ -14,20 +14,23 @@
 // }
 
 
-import styled from 'styled-components'
+import React from 'react';
+import styled from 'styled-components';
 
-const ButtonStyle = styled.button`
+const Button = styled.button `
     background: transparent;
     border-radius: 3px;
     border: 2px solid #bf4f74;
     color: #bf4f74;
     margin: 0.1em;
     padding: 0.25em 1em;
-`
+`;
 
 export default function StyledComponent() {
   return (
-    <ButtonStyle>click</ButtonStyle>
+    <div>
+      <Button>Click Me</Button>
+    </div>
   )
 }
 

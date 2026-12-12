@@ -8,12 +8,12 @@
 //   )
 // }
 
-// import image from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
+// import img from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
 // export default function SrcImages() {
 //   return (
-//     <>
-//         <img src={image} alt="image" />
-//     </>
+//     <div>
+//         <img src={img} alt="img"/>
+//     </div>
 //   )
 // }
 
@@ -35,22 +35,23 @@
 //   )
 // }
 
-import image from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
+import React from 'react'
+import img from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
 import './index.css'
-export default function SrcImages(){
-    return(
-        <div
-            style={{
-                
-                width : 640,
-                height : 320,
-                background : `url(${image})`
-            }}
-            className='bg'
-        ></div>
-    )
-    
+
+export default function SrcImages() {
+  return (
+    <div
+        style={{
+            width : 600,
+            height : 320,
+            background : `url(${img})`
+        }}
+        className='bg'
+    ></div>
+  )
 }
+
 
 /*
     src 폴더에서 이미지 렌더링하기

@@ -17,9 +17,9 @@ export default function Text() {
         onBuy = {onBuy}
         onCardClick = {CardClick}
       >
-        <p>M4 Pro</p>
-        <p>24GB RAM</p>
-        <p>512GB SSD</p>
+        <li><p>M4 Pro</p></li>
+        <li><p>24GB RAM</p></li>
+        <li><p>512GB SSD</p></li>
       </CommentCard>
     </div>
   );

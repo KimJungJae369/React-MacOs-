@@ -10,11 +10,11 @@ type UserType = {
 export default function User({title, brand, price, children} : UserType) {
   return (
     <div>
-        <h2>{title}</h2>
-        <p>브랜드 : {brand}</p>
-        <h1>가격 : {price.toLocaleString()}원</h1>
-        <p>추가 정보 개수: {React.Children.count(children)}</p>
-        {children}
+      <h3>{title}</h3>
+      {brand}
+      <h1>{price.toLocaleString()}원</h1>
+      <p>추가 항목 : {React.Children.count(children)}</p>
+      <ul>{children}</ul>
     </div>
   )
 }

@@ -25,7 +25,7 @@
 //     )
 // }
 
-// const  Component4 = function(){
+// const Component4 = function(){
 //     return(
 //         <h1>함수 표현식</h1>
 //     )

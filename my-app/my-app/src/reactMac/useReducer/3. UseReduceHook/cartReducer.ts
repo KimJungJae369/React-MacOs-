@@ -28,12 +28,12 @@
 export type CartItem = {id : number, name : string}
 export function cartReducer(state : CartItem[], action : {type : string; payload? : CartItem}){
   switch(action.type){
-    case 'ADD_ITEM' : 
+    case  "ADD_ITEM" : 
       if(!action.payload) return state
 
       return [...state, action.payload]
 
-    default : 
-      return state
+      default : 
+        return state;
   }
 }

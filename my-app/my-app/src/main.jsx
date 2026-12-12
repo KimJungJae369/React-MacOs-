@@ -85,9 +85,11 @@ import './index.css'
 // TailwindCss 스타일링
 
 // import ImageRendering from './reactMac/Images/1. ImageRendering'
-import SrcImages from './reactMac/Images/2. SrcImages'
+// import SrcImages from './reactMac/Images/2. SrcImages'
 // 이미지 렌더링
 
+import Font from './reactMac/Font/1. FontApply'
+// 폰트 적용
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     {/* <App /> */}
@@ -131,7 +133,6 @@ createRoot(document.getElementById('root')).render(
     {/* <Text/> */}
     {/* 캡처링, 버블링, 이벤트 전파 막기, 이벤트 기본 동작 막기 */}
 
-
     {/* <ComponentState /> */}
     {/* <StateText /> */}
     {/* state, state 변수, useState, useState Hook */}
@@ -159,7 +160,10 @@ createRoot(document.getElementById('root')).render(
     {/* TailwindCssStyle 스타일링*/}
 
     {/* <ImageRendering /> */}
-    <SrcImages />
+    {/* <SrcImages /> */}
     {/* 이미지 렌더링 */}
+
+    <Font/>
+    {/* 폰트 적용 */}
   </StrictMode>
 )

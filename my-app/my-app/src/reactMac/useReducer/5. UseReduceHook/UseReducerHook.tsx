@@ -28,8 +28,8 @@ export default function UseReducerHook() {
     const reset = () => setCount(0);
   return (
     <div>
-        <CountDisplay count={count} />
-        <ConutButton incerment={incerment} decrement={decrement} reset={reset} />
+        <CountDisplay count={count}/>
+        <ConutButton incerment={incerment} decrement={decrement} reset={reset}/>
     </div>
   )
 }
@@ -58,7 +58,7 @@ export default function UseReducerHook() {
     }
 
 
-    - CountDisplay 컴포넌트 : 카운트 값을 화면에 표시하는 역할 (const 정의)
+    -CountButton 컴포넌트 : 카운트 값을 증가, 감소, 초기화하는 버튼을 제공하는 역할 (const 정의, 버튼 클릭 이벤트 핸들러 정의)
     import {useState} from 'react'
     
     export default function ConutButton() {
@@ -76,7 +76,7 @@ export default function UseReducerHook() {
     }
     
 
-    - CountButton 컴포넌트 : 카운트 값을 증가, 감소, 초기화하는 버튼을 제공하는 역할 (const 정의, 버튼 클릭 이벤트 핸들러 정의)
+    - CountDisplay 컴포넌트 : 카운트 값을 화면에 표시하는 역할 (const 정의)
     import {useState} from 'react'
     
     export default function CountDisplay() {

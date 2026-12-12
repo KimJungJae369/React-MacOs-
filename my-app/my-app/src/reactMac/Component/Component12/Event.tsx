@@ -12,7 +12,7 @@ export default function Event() {
     }
   return (
     <div>
-        <Modal {...UserObj} onBuy={onBuy}>
+        <Modal{...UserObj} onBuy={onBuy}>
             <p>M4 Pro칩</p>
             <p>24GB RAM</p>
             <p>512GB SSD</p>

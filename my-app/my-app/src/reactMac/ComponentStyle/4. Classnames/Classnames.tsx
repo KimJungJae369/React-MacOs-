@@ -1,5 +1,4 @@
 // 글로벌 스타일
-// import './classsname.css'; 
 // import classNames from 'classnames';
 // import Children from './Children';
 
@@ -17,24 +16,51 @@
 //   );
 // }
 
+// export default function Classnames() {
+//   const isAction = true;
+//   return (
+//     <div>
+//       <button className={classNames('btn', {'is-action' : isAction})}>App Button</button>
+//     </div>
+//   )
+// }
+
+
+
+
+
+
+
 // CSS 모듈
 import styles from './style.module.css';
 import classNames from 'classnames/bind';
 import Children from './Children';
 
-export default function Classnames() {
-  const isActive = true;
+// export default function Classnames() {
+//   const isActive = true;
 
+//   const cx = classNames.bind(styles);
+//   return (
+//     <div>
+//       <button className={cx({btn : true, 'is-active': isActive })}>
+//         App Button
+//       </button>
+//       <Children />
+//     </div>
+//   ); 
+// }
+
+export default function Classnames() {
+  const isAction = true;
   const cx = classNames.bind(styles);
   return (
     <div>
-      <button className={cx({btn : true, 'is-active': isActive })}>
-        App Button
-      </button>
+        <button className={cx({btn : true, 'is-action' : isAction})}>App Button</button>
       <Children />
     </div>
-  ); 
+  )
 }
+
 
 /*
     Classnames 라이브 러리

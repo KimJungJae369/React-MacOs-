@@ -15,12 +15,10 @@
 //     )
 // }
 
-import React from 'react'
-
 type UserType = {
   name : string,
   age : number,
-  body : string,
+  body : string
   Handler : () => void
 }
 
@@ -34,7 +32,6 @@ export default function User({name, age, body, Handler} : UserType) {
     </div>
   )
 }
-
 
 
 

@@ -18,13 +18,14 @@
 // 	}
 // }
 
-export const initialUser = {name : ''}
 
-export function userReducer(state : typeof initialUser, action : {type : string; payload? : any}){
+export const initialUser = {name : ''}
+export function useReducers(state : typeof initialUser, action : {type : string; payload ? : any}){
 	switch(action.type){
 		case "SET_USER" : 
 			return {...state, ...action.payload}
-		default : 
+
+		default : 	
 			return state;
 	}
 }

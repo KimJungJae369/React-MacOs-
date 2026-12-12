@@ -9,9 +9,10 @@
 
 // export default function Handler() {
 //   return (
-//     <button onClick={() => alert('인라인 핸들러')}>Handler</button>
+//     <button onClick={() => {alert('인라인')}}>Handler</button>
 //   )
 // }
+
 
 
 
@@ -61,13 +62,14 @@
 // import React from 'react'
 
 // export default function Handler() {
-//     const hanlderClick = () => {
+//     const handleClick = () => {
 //         console.log('함수 참조');
 //     }
 //   return (
-//     <button onClick={hanlderClick}>Handler</button>
+//     <button onClick={handleClick}>Handler</button>
 //   )
 // }
+
 
 
 
@@ -127,16 +129,16 @@
 //     )
 // }
 
-import React from 'react'
+// import React from 'react'
 
-export default function Handler() {
-    const hanlderClick = (title : string) => {
-        console.log(title);
-    }
-  return (
-    <button onClick={() => hanlderClick('이벤트 핸들러')}>Handler</button>
-  )
-}
+// export default function Handler() {
+//     const handleClick = (title : string) => {
+//         console.log(title);
+//     }
+//   return (
+//     <button onClick={() => handleClick('Hello')}>Handler</button>
+//   )
+// }
 
 
 

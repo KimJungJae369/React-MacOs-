@@ -10,9 +10,9 @@ export default function Children() {
     return (
         <>
             <User {...UserObj}>
-                <p>M4 Pro 칩</p>
-                <p>24GB RAM</p>
-                <p>512GB SSD</p>
+                <li>M4 Pro 칩</li>
+                <li>24GB RAM</li>
+                <li>512GB SSD</li>
             </User>
         </>
     )

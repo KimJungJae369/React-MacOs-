@@ -55,32 +55,32 @@ function Header(){
   return(
     <header>
       <h1>Header</h1>
-      <Nav />
     </header>
-  )
-}
-
-function Nav(){
-  return(
-    <nav>
-      <h2>Nav</h2>
-    </nav>
   )
 }
 
 function Article(){
   return(
     <article>
-      <h3>Article</h3>
+      <h2>Article</h2>
     </article>
+  )
+}
+
+function Nav(){
+  return(
+    <nav>
+      <h3>Nav</h3>
+    </nav>
   )
 }
 
 function Section(){
   return(
-    <section>
-      <h4>Section</h4>
-    </section>
+      <section>
+        <h4>Seciton</h4>
+        <Nav />
+      </section>
   )
 }
 

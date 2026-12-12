@@ -46,12 +46,12 @@
 
 import { useReducer } from 'react'
 import counterReducer from './counterReducer'
-import { userReducer, initialUser } from './useReducers'
+import { useReducers, initialUser } from './useReducers'
 import { cartReducer, type CartItem } from './cartReducer'
 
 export default function UseReducerHook() {
   const [count, countDispatch] = useReducer(counterReducer, 0);
-  const [user, userDispatch] = useReducer(userReducer, initialUser);
+  const [user, userDispatch] = useReducer(useReducers, initialUser);
   const [ cart, cartDispatch] = useReducer(cartReducer, [] as CartItem[]);
   return (
     <div>

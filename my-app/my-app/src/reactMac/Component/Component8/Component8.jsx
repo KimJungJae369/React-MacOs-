@@ -21,7 +21,7 @@ import User from './User'
 
 export default function Component8() {
     const UserObj = {
-        name : 'KimJungjae',
+        name : "홍길동",
         age : 31,
         body : '176cm'
     }

@@ -53,11 +53,12 @@ export const button = style({
     padding: '0.9em 1.6em',
     fontSize: '1rem',
     cursor: 'pointer',
-    transition: 'background-color 0.25s ease',
+    transition: 'background-color 0.25s ease', 
     ':hover' : {
-        backgroundColor: '#9d3d63',
+        backgroundColor: 'gray',
     }
 });
+
 export const action = style({
     backgroundColor : "blue",
     border : "2px solid blue",

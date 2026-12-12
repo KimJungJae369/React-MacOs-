@@ -1,12 +1,12 @@
 import React from 'react'
-import image from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
+import img from '../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg'
 
 export default function ImageRendering() {
   return (
     <div style={{
       width: 640,
       height: 360,
-      backgroundImage: `url(${image})`,
+      backgroundImage: `url(${img})`,
       backgroundSize: 'cover',
       backgroundPosition: 'center',
     }}>

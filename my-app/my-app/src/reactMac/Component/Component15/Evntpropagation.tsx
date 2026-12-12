@@ -32,8 +32,7 @@
 //     }
 //   return (
 //     <div onClickCapture={handlerCaptrue}>
-//         부모
-//         <button onClick={handlerBubble}>자식</button>
+//         <button onClick={handlerBubble}>click</button>
 //     </div>
 //   )
 // }
@@ -125,12 +124,10 @@
 //     }
 //   return (
 //     <div onClick={handlerCaptrue}>
-//         부모
-//         <button onClick={handlerBubble}>자식</button>
+//         <button onClick={handlerBubble}>click</button>
 //     </div>
 //   )
 // }
-
 
 
 
@@ -218,8 +215,7 @@
 //     }
 //   return (
 //     <div onClick={handlerCaptrue}>
-//         부모
-//         <button onClick={handlerBubble}>자식</button>
+//         <button onClick={handlerBubble}>click</button>
 //     </div>
 //   )
 // }

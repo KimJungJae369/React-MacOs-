@@ -33,19 +33,19 @@ import {use, useState} from 'react'
 // export default function UseStateHook3() {
 //     const [name, setName] = useState<string | null>(null);
 //     const [age, setAge] = useState(0);
-//     const [gender, setGender] = useState<string | null>(null)
+//     const [gender, setGender] = useState<string | null>(null);
 
-//     const handlerClick = () => {
+//     const handleClick = () => {
 //         setName('홍길동');
 //         setAge(31);
-//         setGender('남자');
+//         setGender('180cm');
 //     }
 //   return (
 //     <div>
 //         <p>name : {name}</p>
-//         <p>age : {age}</p>
-//         <p>gender : {gender}</p>
-//         <button onClick={handlerClick}>click</button>
+//         <p>Age : {age}</p>
+//         <p>Gender : {gender}</p>
+//         <button onClick={handleClick}>click</button>
 //     </div>
 //   )
 // }
@@ -93,8 +93,7 @@ import {use, useState} from 'react'
 
 // export default function UseStateHook3() {
 //     const [count, setCount] = useState(0);
-
-//     const handlerClick = () => {
+//     const handleClick = () => {
 //         setCount(count + 1);
 //         setCount(count + 1);
 //         setCount(count + 1);
@@ -104,10 +103,11 @@ import {use, useState} from 'react'
 //   return (
 //     <div>
 //         <h1>Count : {count}</h1>
-//         <button onClick={handlerClick}>click</button>
+//         <button onClick={handleClick}>click</button>
 //     </div>
 //   )
 // }
+
 
 
 
@@ -162,45 +162,20 @@ import React from 'react'
 
 export default function UseStateHook3() {
     const [count, setCount] = useState(0);
-
-    const handlerClick = () => {
-        setCount(count => count + 1);
-        setCount(count => count + 1);
-        setCount(count => count + 1);
-        setCount(count => count + 1);
-        setCount(count => count + 1);
+    const handleClick = () => {
+        setCount(prev => prev + 1);
+        setCount(prev => prev + 1);
+        setCount(prev => prev + 1);
+        setCount(prev => prev + 1);
+        setCount(prev => prev + 1);
     }
   return (
     <div>
         <h1>Count : {count}</h1>
-        <button onClick={handlerClick}>click</button>
+        <button onClick={handleClick}>click</button>
     </div>
   )
 }
-
-
-
-
-
-// 3. 상태 변경 함수에서 값을 직접 전달할 때 주의할 점 - 콜백함수 전달 방식 - 
-// export default function UseStateHook3() {
-//     const [count, setCount] = useState(0);
-
-//     const clickHandler = () => {
-//         setCount((count) => count + 1);
-//         setCount((count) => count + 1);
-//         setCount((count) => count + 1);
-//     }
-//     return (
-//         <>
-//             <h1>Count : {count}</h1>
-//             <button onClick={clickHandler}>click</button>
-//         </>
-//     )
-// }
-
-
-
 
 
 

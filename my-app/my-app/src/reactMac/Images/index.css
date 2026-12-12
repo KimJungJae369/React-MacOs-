@@ -1,8 +1,14 @@
-.bg {
+/* .bg {
     width: 640px;
     height: 360px;
     background-image: url('../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg') ;
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
+} */
+
+
+.bg{
+    background: url('../../assets/images/ahmetyuksek-winding-dirt-road-10430189_1920.jpg') no-repeat center center;
+    border : 5px solid red
 }

@@ -1,7 +1,7 @@
 import React, { Dispatch, SetStateAction } from 'react'
 
 // 첫 번째 방법
-// export default function Count({count, setCount} : {count : number, setCount : Dispatch<SetStateAction<number>>}) {
+// export default function Count({} : {count : number, setCount : Dispatch<SetStateAction<number>>}) {
 //   return (
 //     <>
 //         <h1>Count : {count}</h1>
@@ -10,7 +10,12 @@ import React, { Dispatch, SetStateAction } from 'react'
 //   )
 // }
 
-// export default function Count({count, setCount} : {count : number, setCount : Dispatch<SetStateAction<number>>}) {
+// type CountType = {
+//   count : number,
+//   setCount : Dispatch<SetStateAction<number>>
+// }
+
+// export default function Count({count, setCount} : CountType) {
 //   return (
 //     <div>
 //       <h1>Count : {count}</h1>
@@ -18,7 +23,6 @@ import React, { Dispatch, SetStateAction } from 'react'
 //     </div>
 //   )
 // }
-
 
 
 
@@ -37,15 +41,20 @@ import React, { Dispatch, SetStateAction } from 'react'
 //     </>
 //   )
 // }
+type CountType = {
+  count : number,
+  handleClick : () => void
+}
 
-export default function Count({count, increment} : {count : number, increment : () => void}) {
+export default function Count({count, handleClick} : CountType) {
   return (
     <div>
       <h1>Count : {count}</h1>
-      <button onClick={increment}>증가</button>
+      <button onClick={handleClick}>증가</button>
     </div>
   )
 }
+
 
 
 

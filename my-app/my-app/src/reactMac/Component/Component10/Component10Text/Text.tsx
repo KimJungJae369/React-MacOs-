@@ -1,75 +1,21 @@
-// type HeaderType = {
-//   title : string
-// }
-
-// function Header({title} : HeaderType){
-//   return <h1>{title}</h1>
-// }
-
-// type Subtype = {
-//   id : number,
-//   name : string,
-//   age : number
-// }
-
-// type SectionType = {
-//   lists : Subtype[];
-// }
-
-// function Section({lists} : SectionType){
-//   return(
-//     <ul>
-//       {lists.map((item) => (
-//         <li key={item.id}>
-//           {item.name} : {item.age}
-//         </li>
-//       ))}
-//     </ul>
-//   )
-// }
-
-// type FooterType = {
-//   footers : string
-// }
-
-// function Footer({footers} : FooterType){
-//   return <h2>{footers}</h2>
-// }
-
-// export default function Text() {
-//   const list = [
-//     { id: 1, name: 'Jone', age: 20 },
-//     { id: 2, name: 'Hund', age: 25 },
-//     { id: 3, name: 'Jena', age: 24 },
-//   ]
-
-//   return (
-//     <div style={{ border: '1px solid #fff' }}>
-//       <Header title="Header"/>
-//       <Section lists={list}/>
-//       <Footer footers='Footer'/>
-//     </div>
-//   )
-// }
-
 type HeaderType = {
   title : string,
 }
 
 function Header({title} : HeaderType){
   return(
-    <p>{title}</p>
+    <h1>{title}</h1>
   )
 }
 
-type SumType = {
+type subType = {
   id : number,
   name : string,
   age : number
 }
 
 type SectionType = {
-  lists : SumType[];
+  lists : subType[];
 }
 
 function Section({lists} : SectionType){
@@ -90,11 +36,10 @@ type FooterType = {
 
 function Footer({footers} : FooterType){
   return(
-    <p>
-      {footers}
-    </p>
+    <h2>{footers}</h2>
   )
 }
+
 
 export default function Text() {
   const list = [

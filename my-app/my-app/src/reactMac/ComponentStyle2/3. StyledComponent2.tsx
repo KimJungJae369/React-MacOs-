@@ -1,23 +1,46 @@
+// import styled, { css } from 'styled-components';
+
+// const Button = styled.button<{ $primary?: boolean }>`
+//     background : transparent;
+//     border-radius : 3px;
+//     border : 2px solid #bf4f74;
+//     color : #333;
+//     marign : 0.1em;
+//     padding : 0.25em, 1em;
+//     ${(props) => 
+//         props.$primary && 
+//         css`
+//             background : #bf4f74;
+//             color : #fff
+//         `
+//     }
+// `;
+
+// export default function StyledComponent2() {
+//   return 
+// }
+
+
 import styled, { css } from 'styled-components';
 
-const Button = styled.button<{ $primary?: boolean }>`
-    background : transparent;
-    border-radius : 3px;
-    border : 2px solid #bf4f74;
-    color : #333;
-    marign : 0.1em;
-    padding : 0.25em, 1em;
-    ${(props) => 
-        props.$primary && 
+const Button = styled.button<{ $styleds?: boolean }>`
+    background: transparent;
+    border-radius: 3px;
+    border: 2px solid #bf4f74;
+    color: #333;
+    margin: 0.1em;
+    padding: 0.25em 1em;
+
+    ${(props) =>
+        props.$styleds &&
         css`
-            background : #bf4f74;
-            color : #fff
-        `
-    }
-`;
+            background: #bf4f74;
+            color: #fff;
+        `}
+`
 
 export default function StyledComponent2() {
-  return <Button $primary>Click Me</Button>
+    return <Button $styleds>Click Me</Button>;
 }
 
 /*

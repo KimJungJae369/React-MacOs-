@@ -45,7 +45,7 @@ import {useReducer, useState} from 'react'
 // }
 
 type Action = {
-  type : string
+  type : string,
 }
 
 function reducer(state : number, action : Action){
@@ -53,11 +53,11 @@ function reducer(state : number, action : Action){
     case 'INCREMENT' : 
       return state + 1;
 
-    case 'DECREMENT' : 
+    case "DECREMENT" : 
       return state - 1;
 
-    default : 
-      return 0;
+    default :   
+      return state;
   }
 }
 
